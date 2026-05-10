@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+
+# python cache
+__pycache__/
+*.pyc
+
+# output files
+output/*
+
+# resource files
+resource/*
+
+# keep directory structure
+!output/.gitkeep
+!resource/.gitkeep
